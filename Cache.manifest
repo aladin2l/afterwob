@@ -14,6 +14,7 @@ src/ps4/payload.bin #39452f5e1c305ac9efcb4745eef7958b
 src/thread.js #1f263c2143c63221945a12b03e1254d8
 src/userland.js #b97a5d9225ed3965ae6181efc7f2e2eb
 src/worker.js #36e2ca4015c7aa769ea4ec708cedbbf7
+logo_raw.png
 
 NETWORK:
 *
